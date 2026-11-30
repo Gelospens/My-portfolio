@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jairus Abulencia Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="brand-title" id="nav-title">My portfolio</div>
+      
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="Home.html" class="active">Home</a>
+        <a href="About.html">About me</a>
+        <a href="Projects.html">Projects</a>
+        <a href="Skills.html">Skills</a>
+        <a href="Education.html">Education</a>
+        <a href="Contact.html">Contact</a>
+      </nav>
+
+      <!-- Secret Code Input (Top Right) -->
+      <form class="secret-code-form" id="secret-code-form" aria-label="Secret Access Code">
+        <input 
+          type="text" 
+          id="secret-code-input" 
+          placeholder="ENTER CODE..." 
+          autocomplete="off" 
+          aria-label="Enter secret code"
+        />
+        <button type="submit" class="secret-submit-btn">UNLOCK</button>
+      </form>
+    </div>
+
+    <div class="circuit-divider" aria-hidden="true">
+      <div class="line-top"></div>
+      <div class="line-bottom"></div>
+    </div>
+  </header>
+
+  <main>
+    <div class="glitch-banner" aria-label="Professional Artist">
+      <span class="glitch" data-text="Professional">Professional</span>
+      <span class="glitch" data-text="Artist">Artist</span>
+    </div>
+        
+    <section id="home" class="section home-section">
+      <div class="hero-content">
+        <div class="hero-image-wrapper">
+          <img src="Images/Yagami.jpg" alt="Jairus Abulencia" class="hero-img" />
+        </div>
+        <div class="hero-text">
+          <h1>Hello!, I am <span class="gold-text">Jairus Angelo Abulencia</span></h1>
+          <h2>Welcome to my Portfolio!</h2>
+          <p>Here you can see My skills, Projects, Interests and more!</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal for Secret Image -->
+  <div class="lightbox-overlay" id="secret-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-toolbar">
+      <span class="lightbox-title" id="lightbox-title">// CLASSIFIED ARTWORK UNLOCKED</span>
+      <div class="lightbox-controls">
+        <button type="button" class="lightbox-btn" id="lightbox-zoom-btn">Zoom In</button>
+        <button type="button" class="lightbox-btn" id="lightbox-close-btn">Exit [ESC]</button>
+      </div>
+    </div>
+    <div class="lightbox-stage" id="lightbox-stage">
+      <!-- Replace src with your hidden artwork path -->
+      <img src="Images/SecretArt.jpg" alt="Secret Unlocked Artwork" class="lightbox-img" id="lightbox-img" />
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
